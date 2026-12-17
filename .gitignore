@@ -1,0 +1,46 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Personal VS Code settings
+.vscode/settings.json
+# Downloaded project archives
+*.zip
+
+# Python environments and cache
+**/.venv/
+**/venv/
+**/__pycache__/
+**/site-packages/
+
+# Generated files
+.streamlit/cache/

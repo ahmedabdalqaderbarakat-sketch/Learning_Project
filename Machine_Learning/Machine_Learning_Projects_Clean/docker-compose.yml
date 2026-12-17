@@ -1,0 +1,31 @@
+services:
+  01-iris-classifier:
+    build: ./01-iris-classifier
+    ports: ["8501:8501"]
+  02-diabetes-regression:
+    build: ./02-diabetes-regression
+    ports: ["8502:8501"]
+  03-breast-cancer-rf:
+    build: ./03-breast-cancer-rf
+    ports: ["8503:8501"]
+  04-wine-svm:
+    build: ./04-wine-svm
+    ports: ["8504:8501"]
+  05-digit-recognizer:
+    build: ./05-digit-recognizer
+    ports: ["8505:8501"]
+  06-customer-segmentation:
+    build: ./06-customer-segmentation
+    ports: ["8506:8501"]
+  07-spam-detector:
+    build: ./07-spam-detector
+    ports: ["8507:8501"]
+  08-pca-explorer:
+    build: ./08-pca-explorer
+    ports: ["8508:8501"]
+  09-anomaly-detection:
+    build: ./09-anomaly-detection
+    ports: ["8509:8501"]
+  10-decision-tree-explorer:
+    build: ./10-decision-tree-explorer
+    ports: ["8510:8501"]
